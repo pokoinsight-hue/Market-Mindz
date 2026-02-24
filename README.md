@@ -1,4 +1,4 @@
-# 📊 Market mindz Clint Perfomnce 7 Report (Power BI)
+# 📊 Market mindz Clint Perfomance(Power BI)
 Market Mindz is a research firm that collaborate with Foods and beverages, Dashboards and report for the clint.
 
 ## Overview
