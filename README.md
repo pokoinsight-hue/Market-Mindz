@@ -1,5 +1,5 @@
 # 📊 Market mindz Clint Perfomance(Power BI)
-Market Mindz is a research firm that collaborate with Foods and beverages, Dashboards and report for the clint.
+Market Mindz is a research firm that collaborate with Foods and beverages Industries, This is the small project to produce a Dashboards and report for the clint.
 
 ## Overview
 This project delivers an end-to-end Power BI dashboard designed to Campaine performance, Buyer Comparision, and Purchase Driver across products, platform, and time. The report focuses on generating decision-ready insights rather than static reporting.
