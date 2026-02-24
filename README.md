@@ -18,13 +18,14 @@ E. performance and buyer decision-making?
 
 ## Dashboard Pages
 ### Page 1 — Campaigen Performance
-<img width="1328" height="748" alt="image" src="https://github.com/user-attachments/assets/fd079009-32b2-4e2d-89c3-289b1caf76af" />
 Provides a snapshot of high level Campaign Perfomance on which campain resulted in most purchases, which product most sold, sales and purchasing platfrom, which are critical for future campaigns.
+<img width="1328" height="748" alt="image" src="https://github.com/user-attachments/assets/fd079009-32b2-4e2d-89c3-289b1caf76af" />
+
 
 ### Page 2 — Buyer Comparision
-<img width="1326" height="741" alt="image" src="https://github.com/user-attachments/assets/1710925b-60b3-4877-8b94-ac0c988a71e7" />
 This helps to study the buyers behaviors based on Education, Salary, Marital Status, Kids and Age.
+<img width="1326" height="741" alt="image" src="https://github.com/user-attachments/assets/1710925b-60b3-4877-8b94-ac0c988a71e7" />
 
 ### Page 3 — Purchase Driver
-<img width="1325" height="744" alt="image" src="https://github.com/user-attachments/assets/d55c2a3a-26f3-4710-93f8-12caeccb6335" />
 Utilized "Key Influencers" Which campaign influnced most areas and there top segments.
+<img width="1325" height="744" alt="image" src="https://github.com/user-attachments/assets/d55c2a3a-26f3-4710-93f8-12caeccb6335" />
